@@ -1,0 +1,8 @@
+*.json
+*.mp4
+*.jpg
+*.png
+*.txt
+!requirements.txt
+.venv/
+__pycache__/

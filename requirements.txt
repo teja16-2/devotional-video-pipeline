@@ -1,0 +1,7 @@
+notebooklm-py[browser]
+google-genai
+google-api-python-client
+google-auth-oauthlib
+imageio-ffmpeg
+pillow
+yt-dlp
